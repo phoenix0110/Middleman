@@ -1,0 +1,37 @@
+{
+  "rules": [
+    {
+      "category_id": null,
+      "keywords": ["限量", "联名"],
+      "max_buy_price": 500,
+      "min_sell_price": 800,
+      "min_margin_pct": 20,
+      "min_want_count": 5,
+      "freshness_hours": 24,
+      "risk_weight": 1.0,
+      "capital_weight": 0.8
+    },
+    {
+      "category_id": null,
+      "keywords": ["潮玩", "泡泡玛特"],
+      "max_buy_price": 300,
+      "min_sell_price": 500,
+      "min_margin_pct": 30,
+      "min_want_count": 3,
+      "freshness_hours": 48,
+      "risk_weight": 0.8,
+      "capital_weight": 0.5
+    },
+    {
+      "category_id": null,
+      "keywords": ["AJ", "Nike", "限量"],
+      "max_buy_price": 1500,
+      "min_sell_price": 2000,
+      "min_margin_pct": 15,
+      "min_want_count": 10,
+      "freshness_hours": 12,
+      "risk_weight": 1.2,
+      "capital_weight": 1.5
+    }
+  ]
+}
